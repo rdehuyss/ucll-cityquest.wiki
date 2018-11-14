@@ -1,0 +1,177 @@
+# Games
+
+## Post `/games`
+### Request Body
+
+    {
+        "name": "Find the treasure in Leuven",
+        "location": "Leuven",
+        "coordinates": {
+            "lat": 50.879171,
+            "lon": 4.701412
+        },
+        "description": "Follow the trail of questions to find the hidden treasure",
+        "questions": [
+            {
+                "question": "What is the main topic in the M-Museum",
+                "coordinates": {
+                    "lat": 50.879154,
+                    "lon": 4.704496
+                },
+                "answers": [
+                    "National History",
+                    "Fashion",
+                    "Modern art"
+                ],
+                "correctAnswer": 3,
+                "extraInformation": "Art museum opened in 2009, architect-designed to unite old buildings with contemporary architecture."
+            },
+            {
+                "question": "How many statues are on the walls?",
+                "coordinates": {
+                    "lat": 50.879127,
+                    "lon": 4.701235
+                },
+                "answers": [
+                    "196",
+                    "236",
+                    "266"
+                ],
+                "correctAnswer": 2,
+                "extraInformation": "15th-century, Gothic-style, former municipal headquarters with spires & 236 sculptures on the walls."
+            }
+        ]
+    }
+
+### Response body
+
+    {
+        "id": "43c84a2a-f03b-4c68-a6af-eb2bb3c64128",
+        "name": "Find the treasure in Leuven",
+        "location": "Leuven",
+        "coordinates": {
+            "lat": 50.879171,
+            "lon": 4.701412
+        },
+        "description": "Follow the trail of questions to find the hidden treasure",
+        "questions": [
+            {
+                "question": "What is the main topic in the M-Museum",
+                "coordinates": {
+                    "lat": 50.879154,
+                    "lon": 4.704496
+                },
+                "answers": [
+                    "National History",
+                    "Fashion",
+                    "Modern art"
+                ],
+                "correctAnswer": 3,
+                "extraInformation": "Art museum opened in 2009, architect-designed to unite old buildings with contemporary architecture."
+            },
+            {
+                "question": "How many statues are on the walls?",
+                "coordinates": {
+                    "lat": 50.879127,
+                    "lon": 4.701235
+                },
+                "answers": [
+                    "196",
+                    "236",
+                    "266"
+                ],
+                "correctAnswer": 2,
+                "extraInformation": "15th-century, Gothic-style, former municipal headquarters with spires & 236 sculptures on the walls."
+            }
+        ]
+    }
+
+## GET `/games`
+### Response body
+
+    [
+        {
+            "id": "43c84a2a-f03b-4c68-a6af-eb2bb3c64128",
+            "name": "Find the treasure in Leuven",
+            "location": "Leuven",
+            "coordinates": {
+                "lat": 50.879171,
+                "lon": 4.701412
+            },
+            "description": "Follow the trail of questions to find the hidden treasure",
+            "questions": [
+                {
+                    "question": "What is the main topic in the M-Museum",
+                    "coordinates": {
+                        "lat": 50.879154,
+                        "lon": 4.704496
+                    },
+                    "answers": [
+                        "National History",
+                        "Fashion",
+                        "Modern art"
+                    ],
+                    "correctAnswer": 3,
+                    "extraInformation": "Art museum opened in 2009, architect-designed to unite old buildings with contemporary architecture."
+                },
+                {
+                    "question": "How many statues are on the walls?",
+                    "coordinates": {
+                        "lat": 50.879127,
+                        "lon": 4.701235
+                    },
+                    "answers": [
+                        "196",
+                        "236",
+                        "266"
+                    ],
+                    "correctAnswer": 2,
+                    "extraInformation": "15th-century, Gothic-style, former municipal headquarters with spires & 236 sculptures on the walls."
+                }
+            ]
+        }
+    ]
+
+## GET `/games/43c84a2a-f03b-4c68-a6af-eb2bb3c64128`
+### Response body
+
+    {
+        "id": "43c84a2a-f03b-4c68-a6af-eb2bb3c64128",
+        "name": "Find the treasure in Leuven",
+        "location": "Leuven",
+        "coordinates": {
+            "lat": 50.879171,
+            "lon": 4.701412
+        },
+        "description": "Follow the trail of questions to find the hidden treasure",
+        "questions": [
+            {
+                "question": "What is the main topic in the M-Museum",
+                "coordinates": {
+                    "lat": 50.879154,
+                    "lon": 4.704496
+                },
+                "answers": [
+                    "National History",
+                    "Fashion",
+                    "Modern art"
+                ],
+                "correctAnswer": 3,
+                "extraInformation": "Art museum opened in 2009, architect-designed to unite old buildings with contemporary architecture."
+            },
+            {
+                "question": "How many statues are on the walls?",
+                "coordinates": {
+                    "lat": 50.879127,
+                    "lon": 4.701235
+                },
+                "answers": [
+                    "196",
+                    "236",
+                    "266"
+                ],
+                "correctAnswer": 2,
+                "extraInformation": "15th-century, Gothic-style, former municipal headquarters with spires & 236 sculptures on the walls."
+            }
+        ]
+    }
